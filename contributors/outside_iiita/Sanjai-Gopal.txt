@@ -1,0 +1,7 @@
+﻿Name: Sanjai Gopal
+GitHub Username: Sanjai-Gopal
+Discord: sanjai_g
+College / Year: Sri Krishna College of Engineering and Technology / 2025-2029 (B.Tech AIDS)
+Roll Number (IIITA students only): N/A
+Devices you can test on (e.g. Android Chrome, iPhone Safari): Desktop Chrome, Android Chrome
+Something interesting about me: I enjoy solving algorithmic problems and building full-stack web apps.
